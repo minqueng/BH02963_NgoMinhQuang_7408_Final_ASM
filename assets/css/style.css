@@ -1,0 +1,60 @@
+/* University LMS — Clean Academic Navy/Teal Theme (Bootstrap 5 Override) */
+:root {
+    --lms-navy: #1B365D;
+    --lms-blue: #2C5E8A;
+    --lms-teal: #2E8B8B;
+    --lms-amber: #C97B2A;
+    --lms-bg: #F4F7FA;
+}
+body {
+    background-color: var(--lms-bg);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #1E293B;
+}
+.navbar-lms {
+    background-color: var(--lms-navy) !important;
+    box-shadow: 0 2px 8px rgba(27, 54, 93, 0.18);
+}
+.btn-lms-primary {
+    background-color: var(--lms-navy);
+    border-color: var(--lms-navy);
+    color: #fff;
+}
+.btn-lms-primary:hover {
+    background-color: var(--lms-blue);
+    border-color: var(--lms-blue);
+    color: #fff;
+}
+.btn-lms-teal {
+    background-color: var(--lms-teal);
+    border-color: var(--lms-teal);
+    color: #fff;
+}
+.btn-lms-teal:hover {
+    background-color: #236f6f;
+    border-color: #236f6f;
+    color: #fff;
+}
+.kpi-card {
+    border-left: 4px solid var(--lms-navy);
+    transition: transform 0.15s ease;
+}
+.kpi-card:hover {
+    transform: translateY(-2px);
+}
+.course-card {
+    border-top: 3px solid var(--lms-blue);
+    transition: box-shadow 0.15s ease;
+}
+.course-card:hover {
+    box-shadow: 0 6px 18px rgba(27, 54, 93, 0.10);
+}
+.quiz-timer-badge {
+    font-size: 1.05rem;
+    letter-spacing: 0.5px;
+}
+.q-nav-btn {
+    width: 40px;
+    height: 40px;
+    font-weight: 600;
+}

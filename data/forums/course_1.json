@@ -1,0 +1,14 @@
+[
+  {
+    "user_name": "Ngo Minh Quang",
+    "role": "Student",
+    "time": "2026-11-18 10:15",
+    "message": "Should the enrollments table enforce a composite unique key on (student_id, course_id)?"
+  },
+  {
+    "user_name": "Ms. Ngo Thi Mai Loan",
+    "role": "Instructor",
+    "time": "2026-11-18 10:22",
+    "message": "Yes! UNIQUE(student_id, course_id) prevents duplicate enrollments at the database layer even under concurrent clicks."
+  }
+]
